@@ -1,0 +1,5 @@
+{
+    "require": {
+        "splattner/mailmanapi": "^1.2"
+    }
+}
